@@ -126,5 +126,4 @@ def login(request):
         )
 
         return redirect("/login")
-    return render(request, 'Login.html')
-
+    return render(request, 'login.html')
