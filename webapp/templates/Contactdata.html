@@ -1,0 +1,21 @@
+<html>
+    <body>
+        <h1>All data</h1>
+        <table border="1">
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>subject</th>
+                <th>Message</th>
+            </tr>
+            {% for contact in Students %}
+            <tr>
+                <td>{{contact.name}}</td>
+                <td>{{contact.email}}</td>
+                <td>{{contact.subject}}</td>
+                <td>{{contact.message}}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </body>
+</html>

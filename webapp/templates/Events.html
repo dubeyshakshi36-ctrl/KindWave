@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<title>Charity Donation website</title>
+
+<style>
+body{
+    background:#f8f9fa;
+}
+.navbar {
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+    padding: 15px 0;
+    background: black;
+}
+
+.banner{
+    background:url("https://plus.unsplash.com/premium_photo-1701520449955-569a0f491317?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGJhbm5lcnxlbnwwfHwwfHx8MA==") center/cover;
+    height:350px;
+    position:relative;
+}
+
+.banner::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.55);
+}
+
+.banner-content{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    color:#fff;
+    text-align:center;
+}
+
+.title{
+    color:#198754;
+    font-weight:bold;
+}
+
+.event-card{
+    border:none;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.event-card:hover{
+    transform:translateY(-5px);
+}
+
+.event-card img{
+    height:220px;
+    object-fit:cover;
+}
+
+.date-box{
+    position:absolute;
+    top:15px;
+    left:15px;
+    background:#198754;
+    color:#fff;
+    padding:8px 12px;
+    border-radius:10px;
+    text-align:center;
+    font-weight:bold;
+}
+
+.btn-success{
+    border-radius:30px;
+}
+
+.contact-box{
+    background:#eef8ef;
+    padding:50px;
+    border-radius:15px;
+}
+
+.footer{
+    background:#0f172a;
+    color:white;
+    padding:60px 10% 20px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.footer-box{
+    flex:1;
+    min-width:220px;
+}
+
+.footer-box h3{
+    margin-bottom:15px;
+}
+
+.footer-box p,
+.footer-box a{
+    display:block;
+    color:#d1d5db;
+    text-decoration:none;
+    margin:8px 0;
+}
+
+.footer-box a:hover{
+    color:#60a5fa;
+}
+
+.footer hr{
+    margin:30px 0 20px;
+    border:0;
+    border-top:1px solid #334155;
+}
+.copyright{
+    text-align:center;
+    color:#cbd5e1;
+}
+</style>
+
+</head>
+<body>
+
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg bg-success-subtle shadow-sm">
+<div class="container">
+
+<a class="navbar-brand fw-bold " href="#">
+KindWave
+</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto fw-bold">
+
+<li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+
+<li class="nav-item"><a class="nav-link " href="/about">About</a></li>
+
+<li class="nav-item"><a class="nav-link" href="/gallery">Gallery</a></li>
+
+<li class="nav-item"><a class="nav-link active text-primary " href="/events">Events</a></li>
+
+<li class="nav-item"><a class="nav-link" href="/contact">Contact</a></li>
+
+<li class="nav-item">
+ <a class="nav-link donate-btn btn btn-primary" aria-current="page" href="/donate">Donate </a>
+</li>
+
+
+</ul>
+
+</div>
+
+</div>
+</nav>
+
+
+
+
+<!-- Banner -->
+
+<section class="banner">
+
+<div class="banner-content">
+<h1 class="display-3 fw-bold">Our Events</h1>
+
+<p>Join Our Events And Be A Part Of The Change</p>
+
+</div>
+
+</section>
+
+
+<!-- Events -->
+
+<section class="py-5">
+
+<div class="container">
+
+<h2 class="text-center title mb-2">Upcoming Events</h2>
+
+<p class="text-center mb-5">
+Be a part of our mission. Join our upcoming events.
+</p>
+
+<div class="row g-4">
+
+<!-- Card 1 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card event-card">
+
+<div class="position-relative">
+
+<img src="https://static.vecteezy.com/system/resources/thumbnails/065/825/961/small/two-children-are-planting-a-tree-in-the-ground-photo.jpg" class="card-img-top">
+
+<div class="date-box">
+25 <br> May
+</div>
+
+</div>
+
+<div class="card-body">
+
+<h4>Tree Plantation Drive</h4>
+
+<p>
+Join us in planting trees for a greener tomorrow.
+</p>
+
+<p>
+<i class="fa-solid fa-clock text-success"></i>
+09:00 AM - 11:00 AM
+</p>
+
+<p>
+<i class="fa-solid fa-location-dot text-success"></i>
+Central Park, Delhi
+</p>
+
+<a href="#" class="btn btn-outline-success w-100">
+View Details
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Card 2 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card event-card">
+
+<div class="position-relative">
+
+<img src="https://us.123rf.com/450wm/itchaznong/itchaznong2404/itchaznong240402606/229110631-charity-donation-and-volunteering-concept-volunteer-prepare-foodstuff-box-containing-food-to.jpg?ver=6" class="card-img-top">
+
+<div class="date-box">
+02 <br> Jun
+</div>
+
+</div>
+
+<div class="card-body">
+
+<h4>Food Distribution</h4>
+
+<p>
+Help us distribute food to needy families.
+</p>
+
+<p>
+<i class="fa-solid fa-clock text-success"></i>
+10:00 AM - 02:00 PM
+</p>
+
+<p>
+<i class="fa-solid fa-location-dot text-success"></i>
+Old Age Home
+</p>
+
+<a href="#" class="btn btn-outline-success w-100">
+View Details
+</a>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Card 3 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card event-card">
+
+<div class="position-relative">
+
+<img src="https://pathkindwebsiteprod.blob.core.windows.net/websiteprod/assets/img/organise-free-health-check-up-camps.jpg" class="card-img-top">
+
+<div class="date-box">
+15 <br> Jun
+</div>
+
+</div>
+
+<div class="card-body">
+
+<h4>Free Health Camp</h4>
+
+<p>
+Free health checkups and medicines.
+</p>
+
+<p>
+<i class="fa-solid fa-clock text-success"></i>
+09:00 AM - 03:00 PM
+</p>
+
+<p>
+<i class="fa-solid fa-location-dot text-success"></i>
+Community Center
+</p>
+
+<a href="#" class="btn btn-outline-success w-100">
+View Details
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Card 4 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card event-card">
+
+<div class="position-relative">
+
+<img src="https://media.gettyimages.com/id/1456860257/photo/women-united-during-the-demonstration-for-equal-rights.jpg?s=612x612&w=0&k=20&c=CDhTbfpI_DjpzbrUd--8anvp469mjCLmEcLFdt1Qwic=" class="card-img-top">
+
+<div class="date-box">
+22 <br> Jun
+</div>
+
+</div>
+
+<div class="card-body">
+
+<h4>Women Empowerment</h4>
+
+<p>
+Skill development workshop.
+</p>
+
+<p>
+<i class="fa-solid fa-clock text-success"></i>
+11:00 AM - 02:00 PM
+</p>
+
+<p>
+<i class="fa-solid fa-location-dot text-success"></i>
+Hope Hall
+</p>
+
+<a href="#" class="btn btn-outline-success w-100">
+View Details
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Card 5 -->
+
+<div class="col-lg-4 col-md-6">
+
+<div class="card event-card">
+
+<div class="position-relative">
+
+<img src="https://t3.ftcdn.net/jpg/17/65/91/04/360_F_1765910406_qpMdYNLgufRH8rKr2AuPtat2ilvHOZDB.jpg" class="card-img-top">
+
+<div class="date-box">
+30 <br> Jun
+</div>
+
+</div>
+
+<div class="card-body">
+
+<h4>Flood Relief Support</h4>
+
+<p>
+Support relief materials for flood victims.
+</p>
+
+<p>
+<i class="fa-solid fa-clock text-success"></i>
+08:00 AM - 05:00 PM
+</p>
+
+<p>
+<i class="fa-solid fa-location-dot text-success"></i>
+Assam
+</p>
+
+<a href="#" class="btn btn-outline-success w-100">
+View Details
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- Contact Box -->
+
+<section class="pb-5">
+
+<div class="container">
+
+<div class="contact-box text-center">
+
+<h2>Want To Organize An Event With Us?</h2>
+
+<p>
+Partner with us and create a greater impact in the community.
+</p>
+
+<a href="#" class="btn btn-success px-5">
+Contact Us
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+ <section class="contact">
+    <footer class="footer">
+
+      <div class="footer-container">
+
+        <div class="footer-box">
+          <h3>KindWave</h3>
+          <p>KindWave Way is dedicated to spreading kindness through charity and community support.</p>
+        </div>
+
+        <div class="footer-box">
+          <h3>Quick Links</h3>
+          <a href="Home">🏠Home</a>
+          <a href="#About us">🧾About</a>
+          <a href="#reviews">📸Gallery</a>
+          <a href="#contact">📞Contact</a>
+        </div>
+
+        <div class="footer-box">
+          <h3>Contact</h3>
+          <p>📧 support@kindwave.com</p>
+          <p>📞 +91 98765 43210</p>
+          <p>📍 India</p>
+        </div>
+
+        <div class="footer-box">
+          <h3>Follow Us</h3>
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">YouTube</a>
+        </div>
+
+      </div>
+      <hr>
+      <p class="copyright">
+        © 2026 KindWave.All Rights Reserved.
+      </p>
+
+    </footer>
+  </section>
+</div>
+
+</body>
+</html>

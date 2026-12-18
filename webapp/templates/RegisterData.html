@@ -1,0 +1,23 @@
+<html>
+    <body>
+        <h1>All data</h1>
+        <table border="1">
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Password</th>
+                <th>Confirm password</th>
+            </tr>
+            {% for register in Register %}
+            <tr>
+                <td>{{Register.name}}</td>
+                <td>{{Register.email}}</td>
+                <td>{{Register.phone}}</td>
+                <td>{{Register.password}}</td>
+                <td>{{Register.confirm_password}}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </body>
+</html>
