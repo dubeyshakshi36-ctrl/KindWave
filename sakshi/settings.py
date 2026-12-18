@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-bor)iuo^!az4l2r*0$y*+h&&@4wvgye3i&$d$zao3yij65c2h6
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['kindwave-1.onrender.com']
 
 
 # Application definition
