@@ -2,6 +2,7 @@ from django.shortcuts import render, redirect
 from .models import Contact
 from .models import Donate
 from .models import Register
+from .models import Login
 
 def Index(request):
     return render(request, 'Index.html')
@@ -124,6 +125,11 @@ def login(request):
             password=password
 
         )
+
+        Login.objects.create(
+    email=email,
+    password=password
+)
 
         return redirect("/login")
     return render(request, 'login.html')
